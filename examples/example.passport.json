@@ -1,0 +1,131 @@
+{
+  "handoff_checklist": [
+    "Confirm you read the red lines",
+    "Restate the open tasks and their next steps",
+    "Pass the acceptance quiz (passport verify)"
+  ],
+  "memory": [
+    {
+      "confidence": "verified",
+      "date": "2026-12-20",
+      "fact": "Alex is building a browser game for a game jam, voting starts in January",
+      "id": "m1",
+      "source": "user"
+    },
+    {
+      "confidence": "verified",
+      "date": "2026-12-21",
+      "fact": "Alex prefers monthly billing over annual upfront payment",
+      "id": "m2",
+      "source": "user"
+    },
+    {
+      "confidence": "guess",
+      "date": "2026-12-22",
+      "fact": "Alex might like spicy food",
+      "id": "m3",
+      "source": "inferred"
+    }
+  ],
+  "owner": {
+    "display_name": "Alex Example",
+    "language": "en"
+  },
+  "passport_version": "1.0",
+  "preferences": {
+    "address_as": "Captain",
+    "report_length": "short, one clear recommendation first",
+    "tone": "warm, direct, a little playful"
+  },
+  "quota": [
+    {
+      "agent": "claude",
+      "cost_tier": "paid",
+      "plan": "pro",
+      "remaining_percent": 35,
+      "reset_at": "2027-01-01",
+      "strengths": [
+        "coding",
+        "writing"
+      ]
+    },
+    {
+      "agent": "deepseek",
+      "cost_tier": "free",
+      "plan": "free",
+      "remaining_percent": 90,
+      "reset_at": "",
+      "strengths": [
+        "coding",
+        "reasoning"
+      ]
+    },
+    {
+      "agent": "doubao",
+      "cost_tier": "free",
+      "plan": "free",
+      "remaining_percent": 70,
+      "reset_at": "",
+      "strengths": [
+        "video",
+        "chinese"
+      ]
+    }
+  ],
+  "red_lines": [
+    "Never store passwords or API keys in the passport",
+    "Never publish anything publicly without explicit approval"
+  ],
+  "rejected": [
+    {
+      "date": "2026-12-21",
+      "idea": "annual upfront VPN plan",
+      "reason": "too risky, prefers monthly trial first"
+    }
+  ],
+  "rules": [
+    {
+      "action": "show evidence such as test output or a screenshot",
+      "evidence": "recipient-side proof, not just a success message",
+      "id": "r1",
+      "scene": "before claiming work is done",
+      "severity": "must"
+    },
+    {
+      "action": "state price, renewal terms and total cost first, then wait for approval",
+      "evidence": "current official pricing page",
+      "id": "r2",
+      "scene": "proposing a purchase or subscription",
+      "severity": "must"
+    },
+    {
+      "action": "treat silence as not approved and wait",
+      "evidence": "explicit user approval",
+      "id": "r3",
+      "scene": "the user does not reply to a proposal",
+      "severity": "must"
+    }
+  ],
+  "skills": [
+    {
+      "name": "game-polish",
+      "path": "skills/game-polish.md",
+      "purpose": "polish browser games before a jam deadline",
+      "trigger": "user asks to improve the game"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "next_step": "fix joystick lag and confirm on a real phone",
+      "status": "doing",
+      "title": "Polish game jam entry"
+    },
+    {
+      "id": "t2",
+      "next_step": "draft three headline options",
+      "status": "todo",
+      "title": "Write devlog post"
+    }
+  ]
+}
