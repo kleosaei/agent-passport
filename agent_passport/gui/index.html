@@ -1,0 +1,54 @@
+<!doctype html>
+<html lang="en" dir="ltr" data-theme="light">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="light dark">
+  <title>Agent Passport</title>
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+  <link rel="stylesheet" href="/style.css">
+</head>
+<body>
+  <!-- First-run language selection -->
+  <section id="onboarding" class="onboarding hidden" aria-labelledby="ob-title">
+    <div class="onboard-glow g1"></div>
+    <div class="onboard-glow g2"></div>
+    <div class="onboard-card">
+      <div class="onboard-brand">
+        <span class="brand-mark big" aria-hidden="true"></span>
+        <div>
+          <h1 id="ob-title">Agent Passport</h1>
+          <span class="onboard-version" id="ob-version"></span>
+        </div>
+      </div>
+      <p class="onboard-welcome">Choose your language · 选择语言 · 選擇語言 · 言語を選択 · 언어 선택 · Elige tu idioma · Choisissez votre langue · اختر لغتك</p>
+      <div id="lang-grid" class="lang-grid" role="listbox" aria-label="Language"></div>
+      <div class="onboard-actions">
+        <button id="ob-continue" class="btn primary big" type="button" data-action="ob-continue" disabled>
+          <span id="ob-continue-label">Continue</span>
+          <span class="arrow">→</span>
+        </button>
+      </div>
+      <p id="ob-note" class="onboard-note"></p>
+    </div>
+  </section>
+
+  <!-- Main application shell -->
+  <div id="app" class="app hidden">
+    <aside id="sidebar" class="sidebar" aria-label="Main navigation"></aside>
+    <div class="main">
+      <header id="topbar" class="topbar"></header>
+      <main id="content" class="content" tabindex="-1"></main>
+    </div>
+  </div>
+
+  <div id="modal-root"></div>
+  <div id="fb-root"></div>
+  <div id="toast-root" class="toast-root" aria-live="polite"></div>
+
+  <noscript>
+    <p style="padding:24px">Agent Passport needs JavaScript enabled to show its desktop interface.</p>
+  </noscript>
+  <script src="/app.js"></script>
+</body>
+</html>
