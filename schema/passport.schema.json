@@ -1,0 +1,251 @@
+{
+  "$id": "https://example.org/agent-passport/passport.schema.json",
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "properties": {
+    "handoff_checklist": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "memory": {
+      "items": {
+        "properties": {
+          "confidence": {
+            "enum": [
+              "verified",
+              "unconfirmed",
+              "guess"
+            ]
+          },
+          "date": {
+            "type": "string"
+          },
+          "expires": {
+            "type": "string"
+          },
+          "fact": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "source": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "fact",
+          "confidence"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "owner": {
+      "properties": {
+        "display_name": {
+          "minLength": 1,
+          "type": "string"
+        },
+        "language": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "display_name"
+      ],
+      "type": "object"
+    },
+    "passport_version": {
+      "const": "1.0"
+    },
+    "preferences": {
+      "properties": {
+        "address_as": {
+          "type": "string"
+        },
+        "report_length": {
+          "type": "string"
+        },
+        "tone": {
+          "type": "string"
+        }
+      },
+      "type": "object"
+    },
+    "quota": {
+      "items": {
+        "properties": {
+          "agent": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "cost_tier": {
+            "enum": [
+              "free",
+              "cheap",
+              "paid"
+            ]
+          },
+          "plan": {
+            "type": "string"
+          },
+          "remaining_percent": {
+            "maximum": 100,
+            "minimum": 0,
+            "type": "number"
+          },
+          "reset_at": {
+            "type": "string"
+          },
+          "strengths": {
+            "items": {
+              "type": "string"
+            },
+            "type": "array"
+          }
+        },
+        "required": [
+          "agent",
+          "remaining_percent",
+          "cost_tier"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "red_lines": {
+      "items": {
+        "type": "string"
+      },
+      "type": "array"
+    },
+    "rejected": {
+      "items": {
+        "properties": {
+          "date": {
+            "type": "string"
+          },
+          "idea": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "reason": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "idea"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "rules": {
+      "items": {
+        "properties": {
+          "action": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "evidence": {
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "scene": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "severity": {
+            "enum": [
+              "must",
+              "should"
+            ]
+          }
+        },
+        "required": [
+          "id",
+          "scene",
+          "action"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "skills": {
+      "items": {
+        "properties": {
+          "name": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "path": {
+            "type": "string"
+          },
+          "purpose": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "trigger": {
+            "type": "string"
+          }
+        },
+        "required": [
+          "name",
+          "purpose"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    },
+    "tasks": {
+      "items": {
+        "properties": {
+          "due": {
+            "type": "string"
+          },
+          "id": {
+            "minLength": 1,
+            "type": "string"
+          },
+          "next_step": {
+            "type": "string"
+          },
+          "status": {
+            "enum": [
+              "todo",
+              "doing",
+              "done",
+              "cancelled",
+              "parked"
+            ]
+          },
+          "title": {
+            "minLength": 1,
+            "type": "string"
+          }
+        },
+        "required": [
+          "id",
+          "title",
+          "status"
+        ],
+        "type": "object"
+      },
+      "type": "array"
+    }
+  },
+  "required": [
+    "passport_version",
+    "owner"
+  ],
+  "title": "Agent Passport",
+  "type": "object"
+}
