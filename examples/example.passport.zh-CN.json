@@ -1,0 +1,122 @@
+{
+  "passport_version": "1.0",
+  "owner": {
+    "display_name": "小林",
+    "language": "zh-CN"
+  },
+  "preferences": {
+    "address_as": "",
+    "tone": "先给结论，简洁直接",
+    "report_length": "短，先给一条明确建议"
+  },
+  "memory": [
+    {
+      "id": "m1",
+      "fact": "小林在做一个浏览器小游戏，下个月开始投票",
+      "confidence": "verified",
+      "source": "user",
+      "date": "2026-12-20"
+    },
+    {
+      "id": "m2",
+      "fact": "小林更喜欢按月付费，而不是一次性买年费",
+      "confidence": "verified",
+      "source": "user",
+      "date": "2026-12-21"
+    },
+    {
+      "id": "m3",
+      "fact": "小林可能喜欢吃辣",
+      "confidence": "guess",
+      "source": "inferred",
+      "date": "2026-12-22"
+    }
+  ],
+  "rules": [
+    {
+      "id": "r1",
+      "scene": "宣称工作完成前",
+      "action": "出示证据，比如测试输出或截图",
+      "evidence": "接手方能直接验证的凭证",
+      "severity": "must"
+    },
+    {
+      "id": "r2",
+      "scene": "推荐购买或订阅前",
+      "action": "先说清价格、续费条款和总花费，再等用户同意",
+      "evidence": "当前官方定价页面",
+      "severity": "must"
+    },
+    {
+      "id": "r3",
+      "scene": "用户没有回复提议时",
+      "action": "把沉默当作没同意，继续等待",
+      "evidence": "用户明确的同意",
+      "severity": "must"
+    }
+  ],
+  "red_lines": [
+    "绝不把密码或 API 密钥写进护照",
+    "未经明确同意不公开发布任何内容"
+  ],
+  "skills": [
+    {
+      "name": "游戏打磨",
+      "purpose": "在截止前打磨浏览器小游戏",
+      "trigger": "用户要求改进游戏",
+      "path": "skills/game-polish.md"
+    }
+  ],
+  "tasks": [
+    {
+      "id": "t1",
+      "title": "打磨参赛小游戏",
+      "status": "doing",
+      "next_step": "修好摇杆延迟并在真机上确认"
+    },
+    {
+      "id": "t2",
+      "title": "写开发日志",
+      "status": "todo",
+      "next_step": "先拟三个标题备选"
+    }
+  ],
+  "rejected": [
+    {
+      "idea": "一次性买断的年费 VPN 套餐",
+      "reason": "风险太大，更想先按月试用",
+      "date": "2026-12-21"
+    }
+  ],
+  "quota": [
+    {
+      "agent": "deepseek",
+      "plan": "free",
+      "remaining_percent": 90,
+      "reset_at": "",
+      "cost_tier": "free",
+      "strengths": ["写代码", "推理"]
+    },
+    {
+      "agent": "doubao",
+      "plan": "free",
+      "remaining_percent": 70,
+      "reset_at": "",
+      "cost_tier": "free",
+      "strengths": ["视频", "中文"]
+    },
+    {
+      "agent": "claude",
+      "plan": "pro",
+      "remaining_percent": 35,
+      "reset_at": "2027-01-01",
+      "cost_tier": "paid",
+      "strengths": ["写代码", "写作"]
+    }
+  ],
+  "handoff_checklist": [
+    "确认已读懂红线",
+    "复述未完成任务和下一步",
+    "通过验收考试（passport verify）"
+  ]
+}
