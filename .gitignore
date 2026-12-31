@@ -1,0 +1,16 @@
+__pycache__/
+*.pyc
+.venv/
+dist/
+build/
+*.egg-info/
+# Real passports are personal - never commit them
+*.passport.json
+!examples/example.passport.json
+passport.json
+merged.passport.json
+passport-export-*.md
+quiz.json
+answers.json
+*.snapshots/
+.passport-home/
