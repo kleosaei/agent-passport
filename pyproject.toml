@@ -1,0 +1,34 @@
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agent-passport"
+version = "3.0.0"
+description = "Switch AI agents without losing your memory: desktop app + CLI for handoff passport, quota routing and acceptance verification"
+readme = "README.md"
+license = { text = "MIT" }
+requires-python = ">=3.9"
+keywords = ["ai", "agent", "handoff", "memory", "claude", "codex", "deepseek", "i18n", "gui"]
+classifiers = [
+    "License :: OSI Approved :: MIT License",
+    "Programming Language :: Python :: 3",
+    "Topic :: Scientific/Engineering :: Artificial Intelligence",
+]
+
+[project.scripts]
+passport = "agent_passport.cli:main"
+
+[tool.setuptools]
+packages = ["agent_passport"]
+
+[tool.setuptools.package-data]
+agent_passport = [
+    "locales/*.json",
+    "passport.schema.json",
+    "gui/*.html",
+    "gui/*.css",
+    "gui/*.js",
+    "gui/favicon.svg",
+    "gui/locales/*.json",
+]
