@@ -95,7 +95,7 @@ No dependencies. Python 3.9+ standard library only. A Chromium-based browser
 back to your default browser.
 
 ```bash
-git clone https://github.com/<you>/agent-passport.git
+git clone https://github.com/kleosaei/agent-passport.git
 cd agent-passport
 python3 -m agent_passport --help
 # or: pip install .  (provides the `passport` command)
